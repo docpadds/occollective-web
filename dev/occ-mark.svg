@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 70" role="img" aria-labelledby="title desc">
+  <title id="title">OC Collective mark</title>
+  <desc id="desc">A green power symbol beside a blue letter C</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19.5 18.5a25 25 0 1 0 31 0" stroke="#407848" stroke-width="9"/>
+    <path d="M35 5v23" stroke="#407848" stroke-width="9"/>
+    <path d="M112 18C91 1 66 16 66 35s25 34 46 17" stroke="#0060a8" stroke-width="9"/>
+  </g>
+</svg>

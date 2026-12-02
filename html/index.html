@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OC Collective provides practical, personalized support across business, home, technology, and special projects.">
+  <meta name="theme-color" content="#07101b">
+  <title>OC Collective — Business. Home. Technology. Simplified.</title>
+  <link rel="stylesheet" href="styles.css?v=20261202-03">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="OC Collective home">
+      <span class="brand-mark" aria-hidden="true"><img src="occ-mark.svg" alt=""></span>
+      <span class="brand-copy">
+        <strong><span>OC</span> COLLECTIVE <b>LLC</b></strong>
+        <small>BUSINESS • HOME • TECHNOLOGY</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#approach">How we work</a>
+      <a class="button button-small" href="#contact">Let’s connect</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="orb orb-one" aria-hidden="true"></div>
+      <div class="orb orb-two" aria-hidden="true"></div>
+      <div class="hero-inner reveal visible">
+        <p class="eyebrow"><span></span> PERSONALIZED SERVICES • PRACTICAL SOLUTIONS</p>
+        <h1 id="hero-title">
+          <span>Business. Home. Technology.</span>
+          <em class="gradient-emphasis">Simplified.</em>
+        </h1>
+        <p class="hero-intro">Experienced, dependable support for the work you run, the home you love, and the technology that connects it all.</p>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="kicker" id="services-title">What we do</p>
+        </div>
+        <p>Accounting, technology, and flexible project support—handled with care and shaped around what you actually need.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal" id="service-business">
+          <p class="card-label">For your business</p>
+          <h3>Accounting &amp; financial administration</h3>
+          <p>Bookkeeping and administrative support that keeps your small business organized and moving.</p>
+          <ul>
+            <li>Bookkeeping and account organization</li>
+            <li>Billing, payroll coordination, and financial administration</li>
+            <li>Back-office support and special projects</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal" id="service-technology">
+          <p class="card-label">For home and business</p>
+          <h3>Technology solutions &amp; phone systems</h3>
+          <p>Practical help with basic phone systems and everyday technology needs for home and business.</p>
+          <ul>
+            <li>Basic business phone system support</li>
+            <li>Light IT troubleshooting</li>
+            <li>Help with existing home and business technology</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal" id="service-personal">
+          <p class="card-label">For everything else</p>
+          <h3>Personal assistance &amp; special projects</h3>
+          <p>Capable, flexible help for the details and projects that do not fit neatly into a standard service box.</p>
+          <ul>
+            <li>Administrative assistance</li>
+            <li>Research, coordination, and organization</li>
+            <li>One-time or ongoing project support</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="about-copy reveal">
+        <p class="kicker" id="about-title">About OC Collective</p>
+        <p class="lead">Our bespoke approach is simple: listen first, communicate clearly, and shape the work around what you actually need.</p>
+      </div>
+    </section>
+
+    <section class="approach section" id="approach" aria-labelledby="approach-title">
+      <div class="approach-intro reveal">
+        <p class="kicker" id="approach-title">How we work</p>
+      </div>
+      <ol class="process-list">
+        <li class="reveal">
+          <div><h3>Tell us what you need.</h3><p>Share the task, question, or ongoing need.</p></div>
+        </li>
+        <li class="reveal">
+          <div><h3>Agree on a clear plan.</h3><p>We’ll confirm the scope and next steps.</p></div>
+        </li>
+        <li class="reveal">
+          <div><h3>We take it from there.</h3><p>Expect clear communication and dependable follow-through.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy reveal">
+        <p class="kicker">Let’s connect</p>
+        <h2 id="contact-title">What can we <em class="gradient-emphasis">simplify</em> for you?</h2>
+        <p>Send us a few details below, and we’ll follow up.</p>
+        <div class="contact-note"><span aria-hidden="true">✦</span> One project or ongoing support—both are welcome.</div>
+      </div>
+
+      <form class="inquiry-form reveal" id="inquiry-form" action="/api/contact" method="POST">
+        <!-- Anti-spam honeypot and tokens -->
+        <div class="form-honeypot" aria-hidden="true">
+          <label for="company_website">Company Website</label>
+          <input type="text" id="company_website" name="company_website" autocomplete="new-password" tabindex="-1">
+          <input type="text" name="_honey" autocomplete="new-password" tabindex="-1">
+        </div>
+        <input type="hidden" name="_ts" id="form-ts">
+        <input type="hidden" name="_token" id="form-token">
+
+        <div class="field-row">
+          <label>First name<input name="First Name" autocomplete="given-name" required=""></label>
+          <label>Last name<input name="Last Name" autocomplete="family-name" required=""></label>
+        </div>
+        <label>Email<input name="email" type="email" autocomplete="email" required=""></label>
+        <label>What can we help with?
+          <select name="Service" required="">
+            <option value="">Select a service</option>
+            <option>Accounting &amp; business support</option>
+            <option>Technology solutions &amp; phone systems</option>
+            <option>Personal assistance &amp; special project</option>
+            <option>I’m not sure yet</option>
+          </select>
+        </label>
+        <label>Tell us a little more<textarea name="Message" rows="4" placeholder="What would you like to make easier?" required=""></textarea></label>
+        
+        <!-- Cloudflare Turnstile Verification -->
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGdF1HBWOOGpVNhO" data-theme="dark"></div>
+
+        <button class="button form-button" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#top" aria-label="OC Collective home">
+      <span class="brand-mark" aria-hidden="true"><img src="occ-mark.svg" alt=""></span>
+      <span class="brand-copy"><strong><span>OC</span> COLLECTIVE <b>LLC</b></strong><small>BUSINESS • HOME • TECHNOLOGY</small></span>
+    </a>
+    <p>Practical support. Personal attention.</p>
+    <p class="copyright">© <span id="year">2026</span> OC Collective LLC</p>
+  </footer>
+
+  <script src="script.js?v=20261202-03"></script>
+</body>
+</html>
