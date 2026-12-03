@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dev/
+Disallow: /api/
+Disallow: /backups/
+
+Sitemap: https://occollectivellc.com/sitemap.xml
